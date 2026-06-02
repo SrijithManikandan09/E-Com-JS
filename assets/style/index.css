@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Lemon&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+
+body{
+  background-color: #fff;
+  margin: 0 10%;
+}
+
+/* ---------- NAV ---------- */
+.navBar{
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.navBarLogo img{
+  height: 100px;
+  width: auto;
+  display: block;
+}
+.navBarIcons{
+  display: flex;
+  gap: 25px;
+}
+.navBarIcons img{
+  height: 50px;
+  width: auto;
+  display: block;
+}
+.searchBar{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+#search{
+  padding: 6px;
+  width: 300px;
+  margin-top: 5px;
+  display: none;
+}
+.suggestions {
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  position: absolute;
+  z-index: 1000;
+}
+
+.suggestions div {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestions div:hover {
+  background: #f0f0f0;
+}
+.searchBar button{
+  border: none;
+  background: none;
+}
+.filterBar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 16px;
+  margin-bottom: 22px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+.filterGroup{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.filterLabel{
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.typeChips{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.chip{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+.chip input{
+  width: 16px;
+  height: 16px;
+}
+.priceWrap{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#priceRange{
+  width: 220px;
+  accent-color: #111827;
+}
+#priceValue{
+  font-size: 14px;
+  color: #111827;
+  min-width: 64px;
+}
+.cart {
+  position: relative;
+  display: inline-block;
+}
+.cartBadge {
+  position: absolute;
+  top: 25px;
+  right: 3px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  background: #fde047;
+  color: #1f2937;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,.08);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  box-shadow: 0 1px 1px rgba(0,0,0,.06);
+}
+
+/* ---------- PRODUCT GRID ---------- */
+.productListing{
+  display: grid;
+  justify-content: space-evenly;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+.productData{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 5px;
+}
+.productData:hover .productName {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+.productData img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+.productImg:hover {
+  opacity: 0.95;
+  transition: opacity .10s ease-out;
+}
+.productData a{
+  text-decoration: none;
+  color: black;
+}
+.productName{
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.productPrice{
+  font-weight: 600;
+  font-size: 25px;
+}
+/* ---------- ABOUT ---------- */
+.about{
+  padding: 30px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.spotLightLogo img{
+  height: 130px;
+  width: auto;
+  display: block;
+  padding: 30px 0px;
+}
+.about ul{
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+.about ul img{
+  height: 30px;
+  width: auto;
+  display: block;
+}
+.aboutPara {
+  max-width: 80ch;
+  text-align: center;
+  margin: 0 auto;
+  line-height: 1.6;
+  padding-bottom: 20px;
+}
+/* ---------- FOOTER ---------- */
+.siteFooter {
+  margin: 48px 0;
+  padding: 24px 0 40px;
+  color: #4b5563;
+  border-top: 1px solid #e5e7eb;
+}
+.footerTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.moneyAndCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 280px;
+}
+.moneyAndCardLabel {
+  font-size: 13px;
+  color: #6b7280;
+}
+.selectWrap {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+.selectWrap select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  font: inherit;
+  color: #111827;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 36px 10px 14px;
+  line-height: 1.2;
+  cursor: pointer;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+.selectWrap select:hover {
+  border-color: #bfc6cf;
+}
+.selectWrap select:focus {
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 3px rgba(59,130,246,.15);
+}
+.selectWrap .arrowDown {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.paymentIcons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  margin: 22px 0 0 0;
+  padding: 0;
+}
+.paymentIcons li {
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 6px;
+  background: #fff;
+}
+.paymentIcons img {
+  display: block;
+  height: 18px;
+  width: auto;
+}
+
+.footerBottom {
+  max-width: 1100px;
+  margin: 14px auto 0;
+  padding: 0 16px;
+  color: #6b7280;
+}
+.footerBottom small {
+  font-size: 12px;
+}
+.footerBottom .dot {
+  margin: 0 6px;
+  opacity: .6;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+@media (max-width: 480px) {
+  body { margin: 0 12px; }
+
+  .navBar { padding-top: 12px; margin-bottom: 24px; }
+  .navBarLogo img { height: 60px; }
+  .navBarIcons img { height: 28px; }
+  .cartBadge {
+    top: -6px; right: -6px;
+    min-width: 16px; height: 16px;
+    font-size: 10px; line-height: 16px;
+  }
+
+  .productListing{
+    grid-template-columns: 1fr;
+    gap: 18px;
+    justify-items: center;
+  }
+  .productData{
+    width: 100%;
+    max-width: 360px;
+  }
+  .productName { font-size: 14px; }
+  .productPrice { font-size: 18px; }
+
+  .paymentIcons{
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .paymentIcons li:only-child{
+    margin-inline: auto;
+  }
+
+  .about { padding: 20px 0; }
+  .spotLightLogo img { height: 90px; padding: 16px 0; }
+  .aboutPara { padding: 0 8px 16px; max-width: 60ch; }
+
+  .footerTop{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 0 8px;
+  }
+  .moneyAndCard { min-width: auto; }
+  .paymentIcons li { padding: 5px; }
+  .paymentIcons img { height: 16px; }
+
+  .footerBottom { padding: 0 8px; text-align: center; }
+  .siteFooter { margin: 32px 0; padding: 18px 0 28px; }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  body { margin: 0 5%; }
+
+  .navBarLogo img { height: 80px; }
+  .navBarIcons img { height: 36px; }
+
+  .productListing{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    justify-items: center;
+  }
+  .productData { width: 100%; max-width: 360px; }
+
+  .productName { font-size: 15px; }
+  .productPrice { font-size: 20px; }
+
+  .paymentIcons{
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .paymentIcons li:only-child{ margin-inline: auto; }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  body { margin: 0 7%; }
+  .navBarLogo img { 
+    height: 90px; 
+  }
+  .navBarIcons img { 
+    height: 42px; 
+  }
+
+  .productListing{
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+  }
+  .productData { 
+    width: 100%; 
+    max-width: 380px; 
+  }
+
+  .productName { 
+    font-size: 16px; 
+  }
+  .productPrice {
+    font-size: 22px;
+    }
+
+  .paymentIcons{
+    justify-content: center;
+    gap: 10px;
+  }
+  .footerTop { padding: 0 16px;
+    gap: 16px; 
+  }
+  .filterBar{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 12px;
+  }
+  .filterGroup{
+    justify-content: space-between;
+  }
+  #priceRange{ width: 100%; }
+}
+
+
+@media (min-width: 1280px) {
+  body { margin: 0 12%; }
+
+  .productListing{
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    justify-items: center;
+  }
+
+  .paymentIcons{
+    justify-content: center;
+  }
+
+  .footerTop,
+  .footerBottom { max-width: 1200px; }
+}

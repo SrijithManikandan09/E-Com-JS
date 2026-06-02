@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Payment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/style/payment.css">
+</head>
+<body>
+  <div class="wrap">
+    <h2>Order Summary</h2>
+
+    <div class="checkoutData">
+      <div class="checkoutItems">
+        <p>Items</p>
+        <p id="totalItems">0</p>
+      </div>
+      <div class="checkoutItems">
+        <p>Subtotal</p>
+        <p id="subtotal">$0 CAD</p>
+      </div>
+      <div class="checkoutItems total">
+        <p>Order Total</p>
+        <p id="orderTotal">$0 CAD</p>
+      </div>
+    </div>
+    <button id="payBtn" class="pay-btn" type="button">
+      Payment Now
+    </button>
+
+    <p id="successMsg" class="successMsg"></p>
+    <div class="atag"><a href="index.html">Continue shopping</a></div>
+  </div>
+  <script src="assets/js/payment.js"></script>
+</body>
+</html>

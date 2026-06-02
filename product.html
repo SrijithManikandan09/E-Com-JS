@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Site Cart</title>
+    <link rel="stylesheet" href="assets/style/product.css">
+</head>
+<body>
+    <header>
+        <div class="navBar">
+            <div class="navBarLogo"><a href="index.html"><img src="assets/images/spotLight.png" alt="Spot Light"></a></div>
+            <div class="navBarIcons">
+                <div class="search"><img src="assets/images/search.svg" alt="Search"></div>
+                <div class="cart">
+                    <a href="cart.html"><img src="assets/images/cart.svg" alt="Cart"></a>
+                    <span class="cartBadge" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="productPage">
+        </div>
+        <div class="about">
+            <div class="spotLightLogo">
+                <img src="assets/images/spotLightLogo.png" alt="Logo">
+            </div>
+            <p>A brand that strives to inspire and push creative culture forward.</p>
+            <p class="aboutPara">We approach our work with the mentality that every product made is a learning experience to improve our craft. We are practitioners and purveyors of creative culture and are inspired by its various forms from art, design, fashion, music, film, food, and more.</p>
+            <div>
+                <ul>
+                    <li><img src="assets/images/facebook.svg" alt="Facebook"></li>
+                    <li><img src="assets/images/instagram.svg" alt="Instagram"></li>
+                    <li><img src="assets/images/youtube.svg" alt="Youtube"></li>
+                    <li><img src="assets/images/twitter.svg" alt="Twitter"></li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <footer class="siteFooter">
+        <div class="footerTop">
+            <div class="moneyAndCard">
+                <label for="countrySelect" class="moneyAndCardLabel">Country/region</label>
+                <div class="selectWrap">
+                    <select id="countrySelect">
+                        <option selected>Canada (CAD $)</option>
+                        <option>United States (USD $)</option>
+                    </select>
+                    
+                    <span class="arrowDown">▾</span>
+                </div>
+            </div>
+            <ul class="paymentIcons">
+            <li><img src="assets/images/visa.svg" alt="Visa"></li>
+            <li><img src="assets/images/mastercard.svg" alt="Mastercard"></li>
+            <li><img src="assets/images/americanExpress.svg" alt="American Express"></li>
+            <li><img src="assets/images/paypal.svg" alt="PayPal"></li>
+            <li><img src="assets/images/applePay.svg" alt="Apple Pay"></li>
+            <li><img src="assets/images/discover.svg" alt="Discover"></li>
+            </ul>
+        </div>
+
+        <div class="footerBottom">
+            <small>
+            © 2026, theme-spotlight-demo
+            <span class="dot">•</span>
+            Powered by Shopify
+            </small>
+        </div>
+    </footer>
+    <script src="assets/data/cartDetails.js"></script>
+    <script src="assets/data/productDetails.js"></script>
+    <script src="assets/js/product.js"></script>
+</body>
+</html>

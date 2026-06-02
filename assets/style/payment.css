@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Lemon&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+body {
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+.noProduct{
+  display: none;
+}
+.wrap {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+}
+.wrap a:hover , a:visited , a:hover {
+  color: #000;
+  text-decoration: none;
+}
+.atag{
+  text-align: center;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.checkoutData {
+  margin-bottom: 20px;
+}
+
+.checkoutItems {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.checkoutItems.total {
+  font-weight: bold;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pay-btn:hover {
+  background: #333;
+}
+
+.successMsg {
+  text-align: center;
+  color: green;
+  margin-top: 15px;
+  font-weight: bold;
+}
